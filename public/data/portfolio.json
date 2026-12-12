@@ -14,7 +14,7 @@
       "en": "Data Science & Big Data Student",
       "zh": "数据科学与大数据技术专业本科生"
     },
-    "email": "Weihang.Zhang0414.Std@outlook.com",
+    "email": "Weihang.Zhang0414@outlook.com",
     "phone": "+86 15811287916",
     "intro": {
       "en": "Passionate about AI, Large Language Models, and Full-Stack Development. Experienced in building intelligent systems, data mining, and machine learning models.",
@@ -32,14 +32,14 @@
   },
   "education": [
     {
-      "id": "northern-china-university-of-technology-brunel-university-london",
+      "id": "north-china-university-of-technology-brunel-university-of-london",
       "institution": {
-        "en": "Northern China University of Technology & Brunel University London",
+        "en": "North China University of Technology & Brunel University of London",
         "zh": "北方工业大学 & 布鲁内尔大学 (中外合办)"
       },
       "degree": {
-        "en": "B.S. in Data Science and Big Data Technology",
-        "zh": "数据科学与大数据技术专业 本科在读"
+        "en": "B.Eng. in Data Science and Big Data Technology & B.Sc. in Mathematics for Data Science (Dual-Degree, Predicted: First-Class Honours)",
+        "zh": "数据科学与大数据技术（工学学士）& 数据科学数学（理学学士）双学位本科在读（预计一等荣誉学位）"
       },
       "period": "2023.09 - 2027.06",
       "location": {
@@ -47,14 +47,19 @@
         "zh": "北京, 中国"
       },
       "gpa": {
-        "en": "GPA: 89.8/100 (3.83/4.00), Major Rank: 8/105 (Top 7%).",
-        "zh": "绩点：89.8/100 (3.83/4.00)，专业排名：8/105（前7%）。"
+        "en": "Average Score: 90.2/100 | GPA: 3.85/4.0 | Major Rank: 8/104",
+        "zh": "均分：90.2/100 | 绩点：3.85/4.0 | 专业排名：8/104"
       },
       "courses": {
         "en": "Advanced Math (97), Linear Algebra (95), Probability & Statistics (95), Database (95), Data Structures (92), Machine Learning (97).",
         "zh": "高等数学 (97)、线性代数 (95)、概率统计 (95)、数据库 (95)、数据结构 (92)、机器学习 (97)。"
       },
       "scholarships": [
+        {
+          "en": "2025-2026: First-Class Innovation Scholarship, Second-Class Academic Scholarship (North China University of Technology).",
+          "zh": "荣获2025-2026学年：一等创新奖学金、二等学习奖学金（北方工业大学）。",
+          "certificate": ""
+        },
         {
           "en": "2024-2025: Outstanding Student Scholarship, Innovation Scholarship, Academic Excellence Scholarship, Moral Character Scholarship, and Physical & Aesthetic Education Scholarship.",
           "zh": "荣获2024-2025学年：优秀学生奖学金，以及创新、学习奖学金、思想品德和体美奖学金。",
@@ -76,6 +81,11 @@
           "en": "China Undergraduate Engineering Practice and Innovation Competition — Second Prize (2025/07)",
           "zh": "中国大学生工程实践与创新能力大赛 — 全国二等奖 (2025/07)",
           "certificate": "GC-G.jpg"
+        },
+        {
+          "en": "“Challenge Cup” Capital College Students’ Extracurricular Academic Science and Technology Works Competition (Beijing) — Third Prize (2025)",
+          "zh": "“挑战杯”首都大学生课外学术科技作品竞赛（北京市）— 三等奖 (2025)",
+          "certificate": "TZB.png"
         },
         {
           "en": "MathorCup Mathematical Application Challenge — National Second Prize (2026/04)",
@@ -133,7 +143,7 @@
           "certificate": ""
         },
         {
-          "en": "DatangCup National Undergraduate Mobile Communications Competition — Participation Award (2024/04)DatangCup National Undergraduate Mobile Communications Competition — Participation Award (2024/04)",
+          "en": "DatangCup National Undergraduate Mobile Communications Competition — Participation Award (2024/04)",
           "zh": "大唐杯全国大学生移动通信大赛 — 参与奖 (2024/04)",
           "certificate": ""
         }
@@ -166,10 +176,10 @@
         "zh": "快手（北京达佳互联信息技术有限公司）"
       },
       "role": {
-        "en": "Recommendation Algorithm Intern - [E-commerce]",
-        "zh": "推荐算法实习生 - [电商]"
+        "en": "Recommendation Algorithm Intern – E-commerce",
+        "zh": "推荐算法实习生 - 电商"
       },
-      "period": "2026.08 - 2026.11",
+      "period": "2026.09 - Present",
       "location": {
         "en": "Beijing, China",
         "zh": "北京, 中国"
@@ -347,7 +357,7 @@
         "en": "Team Member / Core Modeler & Visualization Lead",
         "zh": "团队成员 / 核心建模与可视化"
       },
-      "period": "2026.02 - 2026.02",
+      "period": "2026.01 - 2026.02",
       "location": {
         "en": "Beijing, China",
         "zh": "北京, 中国"
@@ -355,15 +365,15 @@
       "details": {
         "en": [
           "Problem D of the 2026 ICM, winning the global Honorable Mention (H Prize).",
-          "Built a multi-dimensional leverage decision model across financial, competitive, market, and structural pressure dimensions.",
-          "Applied Multi-Objective Programming (MOP) for player acquisition strategy and Monte Carlo simulation to quantify the stochastic impact of core player injury.",
-          "Designed micro-dynamic ticket pricing multipliers with linear regression and independently generated 25 pages of full English LaTeX typesetting and dynamic charts."
+          "Developed a franchise-management decision model for the Golden State Warriors, balancing profitability and on-court competitiveness using threshold-based expansion and deleveraging strategies.",
+          "Formulated player acquisition as a multi-objective 0–1 integer linear programming problem and applied branch-and-bound optimization to select a 15-player roster within a modeled $191M budget.",
+          "Conducted 10,000 Monte Carlo simulations in Python to assess star-player injuries and insurance/tax relief (estimating $78.73M potential savings), modeled dynamic ticket pricing multipliers, and contributed to a 25-page technical report."
         ],
         "zh": [
           "2026年美国大学生数学建模竞赛 (ICM) D题，荣获全球二等奖 (Honorable Mention, H奖)。",
-          "构建了融合财务、竞技、市场与结构压力的多维度杠杆率决策模型，映射离散管理指令。",
-          "运用多目标规划 (MOP) 计算高性价比引援，并引入蒙特卡洛模拟核心球员伤病对胜率和票价的随机冲击。",
-          "设计了微观动态票价乘数，并独立完成了 25 页全英文 LaTeX 论文排版及成本-收益矩阵、敏感性分析热力图等专业图表。"
+          "为金州勇士队构建球队商业运营与竞技综合决策模型，通过阈值驱动的扩张与降杠杆策略平衡盈利能力与赛场竞争力。",
+          "将球员引援建模为多目标 0–1 整数线性规划问题，应用分支定界法在 1.91 亿美元模拟预算内优化选出 15 人阵容。",
+          "在 Python 中开展 10,000 次蒙特卡洛模拟评估核心球员伤病冲击及保险/税收减免（测算潜在节省达 7,873 万美元），构建动态票价乘数模型并完成 25 页全英文技术报告。"
         ]
       },
       "keywords": {
@@ -408,21 +418,21 @@
         "en": "Project Leader",
         "zh": "项目组长"
       },
-      "period": "2024.11 - 2025.01",
+      "period": "2024.10 - 2025.08",
       "location": {
         "en": "Beijing, China",
         "zh": "北京, 中国"
       },
       "details": {
         "en": [
-          "Program Dev: Led the programming of electromechanical control and auto-sorting based on YOLOv8 vision recognition.",
-          "Hardware Collaboration: Worked closely with mechanical team to ensure perfect combination of appearance and function.",
-          "Achievements: Won Special Prize in Beijing Undergraduate Engineering Practice and Innovation Competition, and National Second Prize."
+          "Edge Vision Pipeline: Deployed a YOLOv8n visual recognition pipeline on a Raspberry Pi, applied data augmentation, and expanded classification from 4 broad categories to 12 specific classes.",
+          "Accuracy & Evaluation: Evaluated via normalized confusion matrix, achieving 100% accuracy for geometrically distinct objects and over 83% accuracy for challenging items such as reflective cans and batteries.",
+          "System Integration & Awards: Implemented simultaneous multi-item detection and independently developed the sorting mechanism; won Grand Prize in Beijing Division and National Second Prize in China Undergraduate Engineering Practice and Innovation Competition (2025)."
         ],
         "zh": [
-          "程序开发：主导编写机械电控与分拣程序，实现舵机精准控制与垃圾桶自动分类，并完善满载检测功能与视觉识别系统，确保 YOLOv8 模型识别准确率和稳定性。",
-          "硬件协作：与机械团队密切合作，共同设计垃圾桶外观，确保外观与功能的完美结合，并建立独立分拣机构。",
-          "项目成果：项目荣获北京市大学生工程实践与创新能力大赛特等奖，并被推荐进入中国大学生工程实践与创新能力大赛并获得全国二等奖。"
+          "端侧视觉流水线：在树莓派部署 YOLOv8n 视觉识别模型，结合数据增强将分类体系从 4 大类细化扩展至 12 个具体类别。",
+          "精度评测表现：通过归一化混淆矩阵评估分类性能，几何特征明显的物品准确率达 100%，反光易拉罐、电池等高难度目标准确率超过 83%。",
+          "机电协同与获奖：实现多垃圾目标同步检测并独立开发分拣机构；荣获 2025 年中国大学生工程实践与创新能力大赛北京市特等奖及全国二等奖。"
         ]
       },
       "keywords": {
@@ -526,21 +536,23 @@
         "en": "Project Leader",
         "zh": "项目组长"
       },
-      "period": "2025.03 - 2026.03",
+      "period": "2025.01 - 2026.03",
       "location": {
         "en": "Beijing, China",
         "zh": "北京, 中国"
       },
       "details": {
         "en": [
-          "Team Coordination: Established agile dev cycle, coordinated hardware chassis design and upper-level software algorithms.",
-          "Multi-Modal Integration: Based on ROS and SLAM tech, achieved indoor mapping and navigation. Deployed YOLO for object detection and Ollama local LLM for offline voice control.",
-          "Achievements: Won First Prize in 2025 'Challenge Cup' Beijing Extracurricular Academic Competition, evaluated as a Municipal Level Project."
+          "Team Leader: Coordinated hardware and software integration, implemented chassis motion control, configured LiDAR sensors, and integrated ROS-based SLAM with path planning for autonomous navigation.",
+          "Vision Upgrade: Replaced HSV-based traffic-light recognition with YOLOv8 object detection to improve localization under varying lighting conditions and for small targets.",
+          "Quantitative Evaluation: Evaluated on 400+ urban scenes from the S2TLD dataset, increasing recall from 17.5% to 67.5% and F1 score from 27% to 70% on the same evaluation set.",
+          "Achievements: Won Third Prize in the 2025 Beijing \"Challenge Cup\" Capital College Students' Extracurricular Academic Science and Technology Works Competition, evaluated as a Municipal Level Project."
         ],
         "zh": [
-          "团队统筹与敏捷管理：定期组织研发会议，建立敏捷开发周期与问题追踪机制；统筹协调底层硬件结构设计与上层软件算法接口对接。",
-          "多模态系统集成与算法落地：基于 ROS 系统与 SLAM 技术实现室内高精度环境建图与自主导航；部署 YOLO 目标检测模型，完成 Ollama 本地大语言模型部署，实现语音控制。",
-          "科研成果与荣誉认可：成功交付具备感知、决策、反馈闭环的产品原型，带队斩获 2025 年 “挑战杯” 首都大学生课外学术科技作品竞赛三等奖，并评定为北京市级大创项目。"
+          "团队统筹与系统集成：担任项目组长，统筹软硬件集成、底盘运动控制、激光雷达配置与测试，并集成基于 ROS 的 SLAM 建图定位与自主导航路径规划。",
+          "视觉识别升级：使用 YOLOv8 目标检测替代传统 HSV 交通信号灯识别方法，显著提升复杂光照及小目标场景下的定位鲁棒性。",
+          "量化评测突破：在 S2TLD 数据集 400+ 城市场景上进行系统评测，同一评测集下召回率从 17.5% 提升至 67.5%，F1 分数从 27% 提升至 70%。",
+          "科研成果与荣誉认可：成功交付闭环原型系统，带队斩获 2025 年“挑战杯”首都大学生课外学术科技作品竞赛北京市三等奖，并获评北京市级大创项目。"
         ]
       },
       "keywords": {
@@ -591,14 +603,14 @@
       },
       "details": {
         "en": [
-          "Experimental Design: Evaluated ChatGPT-5 and Gemini 2.5 on Theory of Mind (ToM) and cognitive biases based on the Kosinski task.",
-          "Quantitative Analysis: Used Python (Pandas, NumPy, SciPy) to parse massive JSON experimental data, introducing Pearson correlation and Bland-Altman statistics.",
-          "Achievements: English paper officially accepted by EIEPD 2026 (EI Compendex & Scopus indexed)."
+          "Experimental Design: Evaluated large language models across multiple psychological dimensions; replicated Kosinski's false-belief task framework to assess theory-of-mind reasoning (advised by Prof. Philipp Koehn & Prof. Bo Wang).",
+          "Quantitative Analysis: Independently processed JSON experimental outputs using Python (pandas, NumPy, SciPy); conducted Pearson correlation, intraclass correlation coefficient (ICC), and Bland–Altman analyses to assess rating reliability and agreement.",
+          "Publication: Zhang, W. (2026). Multidimensional psychological abilities in new-generation large language models. Proceedings of SPIE, 14241, 142413N. https://doi.org/10.1117/12.3114823"
         ],
         "zh": [
-          "实验设计：聚焦大模型与心理学交叉领域，基于经典心理学范式复现 Kosinski 错误信念任务框架，系统性评估 ChatGPT-5、Gemini 2.5 等新一代大模型在心理理论等多维度的类人认知表现。",
-          "量化分析：独立解析大规模 JSON 实验输出数据，利用 Python (Pandas、NumPy、SciPy) 进行核心数据处理与可视化绘制；引入 Pearson 相关系数、Bland-Altman 等严谨的统计学方法。",
-          "科研成果：以第一作者身份撰写并发表英文学术论文，该论文已被第五届电子信息工程与数据处理国际会议 (EIEPD 2026) 正式录用，支持 EI Compendex 与 Scopus 双检索。"
+          "实验设计：围绕大模型多维心理学能力开展评估（指导教师：Philipp Koehn 教授 & 王博教授），复现 Kosinski 错误信念任务框架以评估心理理论（Theory of Mind）推理能力。",
+          "量化分析：独立使用 Python (pandas, NumPy, SciPy) 解析大规模 JSON 实验输出；开展 Pearson 相关分析、组内相关系数 (ICC) 分析及 Bland–Altman 一致性分析评估信度与一致性。",
+          "学术发表：第一作者论文已正式发表于 Proceedings of SPIE, 14241, 142413N (https://doi.org/10.1117/12.3114823)，支持 EI Compendex 与 Scopus 检索。"
         ]
       },
       "keywords": {
@@ -1064,52 +1076,26 @@
       },
       "items": {
         "en": [
-          "Chinese (Native)",
-          "English (Fluent, TOEFL iBT 5)"
+          "Mandarin Chinese (Native)",
+          "English (Fluent, TOEFL iBT: 5.0/6.0)"
         ],
         "zh": [
           "中文 (母语)",
-          "英文 (流利, 托福 iBT 5)"
-        ]
-      }
-    },
-    {
-      "id": "skill-1-38srsl9",
-      "category": {
-        "en": "Office & Media",
-        "zh": "办公与媒体工具"
-      },
-      "items": {
-        "en": [
-          "Word",
-          "Excel",
-          "PowerPoint",
-          "Photoshop",
-          "Premiere Pro",
-          "After Effects",
-          "Final Cut Pro"
-        ],
-        "zh": [
-          "Word",
-          "Excel",
-          "PowerPoint",
-          "Photoshop",
-          "Premiere Pro",
-          "After Effects",
-          "Final Cut Pro"
+          "英文 (流利, 托福 iBT: 5.0/6.0)"
         ]
       }
     },
     {
       "id": "skill-2-v1u4zia",
       "category": {
-        "en": "Programming",
+        "en": "Programming Languages",
         "zh": "编程语言"
       },
       "items": {
         "en": [
           "Python",
           "SQL",
+          "MATLAB",
           "Java",
           "C",
           "C++",
@@ -1118,6 +1104,7 @@
         "zh": [
           "Python",
           "SQL",
+          "MATLAB",
           "Java",
           "C",
           "C++",
@@ -1126,31 +1113,68 @@
       }
     },
     {
-      "id": "skill-3-b8prv82",
+      "id": "skill-1-38srsl9",
       "category": {
-        "en": "AI & Software Dev",
-        "zh": "人工智能与软件开发"
+        "en": "Data Science & ML",
+        "zh": "数据科学与机器学习"
       },
       "items": {
         "en": [
-          "Deep Learning",
-          "Computer Vision (YOLO)",
-          "Transformer",
-          "RAG",
-          "Prompt Engineering",
-          "API Integration",
-          "Spring Boot",
-          "FastAPI"
+          "pandas",
+          "NumPy",
+          "SciPy",
+          "scikit-learn",
+          "XGBoost",
+          "Matplotlib",
+          "Seaborn",
+          "Integer Linear Programming",
+          "Monte Carlo Simulation"
         ],
         "zh": [
-          "深度学习",
-          "计算机视觉 (YOLO)",
-          "Transformer 架构",
-          "检索增强生成 (RAG)",
-          "提示词工程",
-          "API 集成",
+          "pandas",
+          "NumPy",
+          "SciPy",
+          "scikit-learn",
+          "XGBoost",
+          "Matplotlib",
+          "Seaborn",
+          "整数线性规划",
+          "蒙特卡洛模拟"
+        ]
+      }
+    },
+    {
+      "id": "skill-3-b8prv82",
+      "category": {
+        "en": "AI, Software & Hardware",
+        "zh": "AI、软件与硬件开发"
+      },
+      "items": {
+        "en": [
+          "RAG",
+          "FAISS",
+          "FastAPI",
           "Spring Boot",
-          "FastAPI"
+          "SSE",
+          "YOLOv8",
+          "ROS",
+          "SLAM",
+          "Image Processing",
+          "Raspberry Pi",
+          "Arduino"
+        ],
+        "zh": [
+          "RAG",
+          "FAISS",
+          "FastAPI",
+          "Spring Boot",
+          "SSE",
+          "YOLOv8",
+          "ROS",
+          "SLAM",
+          "图像处理",
+          "树莓派 (Raspberry Pi)",
+          "Arduino"
         ]
       }
     }

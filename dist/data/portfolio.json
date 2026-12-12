@@ -14,7 +14,7 @@
       "en": "Data Science & Big Data Student",
       "zh": "数据科学与大数据技术专业本科生"
     },
-    "email": "Weihang.Zhang0414.Std@outlook.com",
+    "email": "Weihang.Zhang0414@outlook.com",
     "phone": "+86 15811287916",
     "intro": {
       "en": "Passionate about AI, Large Language Models, and Full-Stack Development. Experienced in building intelligent systems, data mining, and machine learning models.",
@@ -32,14 +32,14 @@
   },
   "education": [
     {
-      "id": "northern-china-university-of-technology-brunel-university-london",
+      "id": "north-china-university-of-technology-brunel-university-of-london",
       "institution": {
-        "en": "Northern China University of Technology & Brunel University London",
+        "en": "North China University of Technology & Brunel University of London",
         "zh": "北方工业大学 & 布鲁内尔大学 (中外合办)"
       },
       "degree": {
-        "en": "B.S. in Data Science and Big Data Technology",
-        "zh": "数据科学与大数据技术专业 本科在读"
+        "en": "B.Eng. in Data Science and Big Data Technology & B.Sc. in Mathematics for Data Science (Dual-Degree, Predicted: First-Class Honours)",
+        "zh": "数据科学与大数据技术（工学学士）& 数据科学数学（理学学士）双学位本科在读（预计一等荣誉学位）"
       },
       "period": "2023.09 - 2027.06",
       "location": {
@@ -47,14 +47,19 @@
         "zh": "北京, 中国"
       },
       "gpa": {
-        "en": "GPA: 89.8/100 (3.83/4.00), Major Rank: 8/105 (Top 7%).",
-        "zh": "绩点：89.8/100 (3.83/4.00)，专业排名：8/105（前7%）。"
+        "en": "Average Score: 90.2/100 | GPA: 3.85/4.0 | Major Rank: 8/104",
+        "zh": "均分：90.2/100 | 绩点：3.85/4.0 | 专业排名：8/104"
       },
       "courses": {
         "en": "Advanced Math (97), Linear Algebra (95), Probability & Statistics (95), Database (95), Data Structures (92), Machine Learning (97).",
         "zh": "高等数学 (97)、线性代数 (95)、概率统计 (95)、数据库 (95)、数据结构 (92)、机器学习 (97)。"
       },
       "scholarships": [
+        {
+          "en": "2025-2026: First-Class Innovation Scholarship, Second-Class Academic Scholarship (North China University of Technology).",
+          "zh": "荣获2025-2026学年：一等创新奖学金、二等学习奖学金（北方工业大学）。",
+          "certificate": ""
+        },
         {
           "en": "2024-2025: Outstanding Student Scholarship, Innovation Scholarship, Academic Excellence Scholarship, Moral Character Scholarship, and Physical & Aesthetic Education Scholarship.",
           "zh": "荣获2024-2025学年：优秀学生奖学金，以及创新、学习奖学金、思想品德和体美奖学金。",
@@ -69,62 +74,67 @@
       "awards": [
         {
           "en": "US Mathematical Contest in Modeling (MCM/ICM) — H Prize (Honorable Mention) (2026/02)",
-          "zh": "美国大学生数学建模竞赛（MCM/ICM）— H奖（团体）(2026/02)",
+          "zh": "美国大学生数学建模竞赛（MCM/ICM）— H奖 (2026/02)",
           "certificate": "26icm.png"
         },
         {
           "en": "China Undergraduate Engineering Practice and Innovation Competition — Second Prize (2025/07)",
-          "zh": "中国大学生工程实践与创新能力大赛 — 二等奖（团体）(2025/07)",
+          "zh": "中国大学生工程实践与创新能力大赛 — 全国二等奖 (2025/07)",
           "certificate": "GC-G.jpg"
         },
         {
+          "en": "“Challenge Cup” Capital College Students’ Extracurricular Academic Science and Technology Works Competition (Beijing) — Third Prize (2025)",
+          "zh": "“挑战杯”首都大学生课外学术科技作品竞赛（北京市）— 三等奖 (2025)",
+          "certificate": "TZB.png"
+        },
+        {
           "en": "MathorCup Mathematical Application Challenge — National Second Prize (2026/04)",
-          "zh": "MathorCup数学应用挑战赛 — 全国二等奖（团体）(2026/04)",
-          "certificate": ""
+          "zh": "2026MathorCup数学应用挑战赛 — 全国二等奖 (2026/04)",
+          "certificate": "26MMC.png"
         },
         {
           "en": "China Undergraduate Engineering Practice and Innovation Competition, Beijing Division — First Prize (2025/03)",
-          "zh": "中国大学生工程实践与创新能力大赛北京市选拔赛 — 最高等级（团体）(2025/03)",
+          "zh": "中国大学生工程实践与创新能力大赛北京市选拔赛 — 特等奖 (2025/03)",
           "certificate": "GC.png"
         },
         {
-          "en": "National Undergraduate Market Research and Analysis Competition, Beijing Division — Third Prize (2025/04)",
-          "zh": "全国大学生市场调查与分析大赛北京分赛区选拔赛 — 第三等级（团体）(2025/04)",
+          "en": "National Undergraduate Market Research and Analysis Competition, Beijing Division — Special Prize (2025/04)",
+          "zh": "全国大学生市场调查与分析大赛北京分赛区选拔赛 — 三等奖 (2025/04)",
           "certificate": "市场调查.PNG"
         },
         {
           "en": "US Mathematical Contest in Modeling (MCM/ICM) — S Prize (Honorable Mention) (2025/01)",
-          "zh": "美国大学生数学建模竞赛（MCM/ICM）— S奖（团体）(2025/01)",
+          "zh": "美国大学生数学建模竞赛（MCM/ICM）— S奖 (2025/01)",
           "certificate": "25icm.png"
         },
         {
           "en": "Beijing Municipal Undergraduate Mathematics Competition — Third Prize, Individual (2024/11)",
-          "zh": "北京市大学生数学竞赛 — 第三等级（个人）(2024/11)",
+          "zh": "北京市大学生数学竞赛 — 三等奖（个人）(2024/11)",
           "certificate": "SJ.png"
         },
         {
           "en": "MathorCup Mathematical Application Challenge (North China Region) — Third Prize (2025/04)",
-          "zh": "MathorCup数学应用挑战赛（华北赛区）— 第三等级（团体）(2025/04)",
+          "zh": "MathorCup数学应用挑战赛（华北赛区）—三等奖 (2025/04)",
           "certificate": "25MMC.png"
         },
         {
           "en": "NCUT Market Research and Analysis Competition — Second Runner-up (2025/03)",
-          "zh": "北方工业大学市场调查与分析大赛 — 次高等级（团体）(2025/03)",
+          "zh": "北方工业大学市场调查与分析大赛 — 二等奖 (2025/03)",
           "certificate": ""
         },
         {
           "en": "National Undergraduate Basic Engineering Training Comprehensive Ability Competition (School Level) — First Prize (2024/10)",
-          "zh": "大学生基础工程训练综合能力竞赛校内选拔赛 — 最高等级（团体）(2024/10)",
+          "zh": "大学生基础工程训练综合能力竞赛校内选拔赛 — 一等奖 (2024/10)",
           "certificate": ""
         },
         {
-          "en": "DatangCup National Undergraduate Mobile Communications Competition — Participation Award (2024/04)",
-          "zh": "西门子杯校赛 — 二等奖（团体）(2024/04)",
+          "en": "Siemens Cup School Competition — Second Prize (2024/04)",
+          "zh": "西门子杯校赛 — 二等奖 (2024/04)",
           "certificate": "XMZ.png"
         },
         {
           "en": "NCUT London Brunel Institute Career Planning Competition — Third Prize (2023/12)",
-          "zh": "北方工业大学伦敦布鲁内尔学院职业规划大赛 — 三等奖（团体）(2023/12)",
+          "zh": "北方工业大学伦敦布鲁内尔学院职业规划大赛 — 三等奖（个人）(2023/12)",
           "certificate": "ZYGH.png"
         },
         {
@@ -133,8 +143,8 @@
           "certificate": ""
         },
         {
-          "en": "Siemens Cup School Competition — Second Prize (2024/04)",
-          "zh": "大唐杯全国大学生移动通信大赛 — 参与奖（团体）(2024/04)",
+          "en": "DatangCup National Undergraduate Mobile Communications Competition — Participation Award (2024/04)",
+          "zh": "大唐杯全国大学生移动通信大赛 — 参与奖 (2024/04)",
           "certificate": ""
         }
       ],
@@ -147,6 +157,7 @@
         "25icm.png",
         "25MMC.png",
         "26icm.png",
+        "26MMC.png",
         "GC-G.jpg",
         "GC.png",
         "SJ.png",
@@ -158,6 +169,67 @@
     }
   ],
   "internships": [
+    {
+      "id": "kuaishou-beijing-dajia-internet-information-technology-co-ltd",
+      "company": {
+        "en": "Kuaishou (Beijing Dajia Internet Information Technology Co., Ltd.)",
+        "zh": "快手（北京达佳互联信息技术有限公司）"
+      },
+      "role": {
+        "en": "Recommendation Algorithm Intern – E-commerce",
+        "zh": "推荐算法实习生 - 电商"
+      },
+      "period": "2026.09 - Present",
+      "location": {
+        "en": "Beijing, China",
+        "zh": "北京, 中国"
+      },
+      "keywords": {
+        "en": [
+          "AI Search",
+          "Intent Recognition",
+          "Planning Agent",
+          "NER",
+          "Qwen",
+          "BERT",
+          "GPT-4o",
+          "RAG",
+          "A/B Testing"
+        ],
+        "zh": [
+          "AI搜索",
+          "意图识别",
+          "Planning Agent",
+          "NER",
+          "Qwen",
+          "BERT",
+          "GPT-4o",
+          "RAG",
+          "AB实验"
+        ]
+      },
+      "details": {
+        "en": [
+          "End-to-End Badcase Attribution: Established an evaluation framework on 500 daily inspection queries across intent, rewriting, recall, filtering, and summary, identifying Intent Recognition and Planning as key bottlenecks.",
+          "Intent Recognition & NER Optimization: Addressed missing model entities and aggregation keyword misclassifications by constructing 210K model specs (via NER & Qwen3.8-27B) and cross-annotating 100K samples; executed two-stage training (430M pre-train + 3M fine-tune) and hierarchical intent output.",
+          "Planning Agent Redesign & SFT: Expanded Plan Agent taxonomy to 7 categories with a high-constraint pass-through tag to prevent over-rewriting; trained Qwen3-0.6B SFT on 205K queries, established daily GPT-4o badcase active-learning loops, and decoupled summary generation.",
+          "Offline Performance Gains: Improved intent recognition Precision to 0.8880 (+0.78pp) while maintaining 0.9109 Recall; achieved 71% resolution rate on 14 specialized case suites, resolving aggregation query issues.",
+          "Online A/B Experiment Impact: Delivered +1.619% increase in e-commerce intent queries, +2.616% in product intent queries, +0.422% and +0.600% in live-stream showcase card impressions, and +0.288% in overall e-commerce result impressions."
+        ],
+        "zh": [
+          "全链路 Badcase 归因与问题定位：基于每日巡检 500 条真实 Query 设计统一评估口径，建立覆盖“意图识别 → 改写 → 召回 → 过滤 → 总结 → 转化”的全链路归因方法，锁定意图识别与 Planning 为核心瓶颈。",
+          "意图识别与 NER 模型调优：针对型号词漏识与聚合词误判，利用 NER 挖掘与 Qwen3.8-27B 校验构建 21 万型号数据，人工精标 10 万样本（三方交叉验证），修正 37 万聚合词标签；采用两阶段训练（4.3亿预训练+300万精调），并将输出扩展为多层结构。",
+          "Planning Agent 分类与链路重构：将 Plan Agent 扩展为 7 类并新增高约束标签，使高约束多维 Query 直通召回避免过度改写；清洗重标 20.5 万条数据完成 Qwen3-0.6B SFT；结合 GPT-4o 难样本回流与自动化 Badcase 流程，重构 Summary 分步生成。",
+          "离线效果显著突破：意图识别 Precision 提升至 0.8880（+0.78pp），Recall 保持 0.9109；14 条专项 Badcase 解决率达 71%，彻底攻克“xx大全”等聚合词识别难题。",
+          "线上 AB 实验业务增益：两轮迭代推动电商意图搜索次数提升 +1.619%，商品意图搜索次数 +2.616%，商播大卡电商/商品意图曝光分别提升 +0.422% 和 +0.600%，电商结果曝光提升 +0.288%。"
+        ]
+      },
+      "photos": [],
+      "certificates": [
+        "快手实习证明.jpg"
+      ],
+      "hasMarkdown": true
+    },
     {
       "id": "beijing-ascend-artificial-intelligence-technology-co-ltd",
       "company": {
@@ -210,9 +282,7 @@
         ]
       },
       "photos": [
-        "mock-preview-01.svg",
-        "mock-preview-02.svg",
-        "mock-preview-03.svg"
+        "RAG.jpg"
       ],
       "certificates": [
         "Snipaste_2026-05-18_18-53-58.png",
@@ -269,11 +339,7 @@
           "业务理解与报告输出：结合业务场景解释模型结果，输出结构化分析报告与可视化结论。"
         ]
       },
-      "photos": [
-        "mock-preview-01.svg",
-        "mock-preview-02.svg",
-        "mock-preview-03.svg"
-      ],
+      "photos": [],
       "certificates": [
         "拓尔思实习证明.JPG"
       ],
@@ -281,6 +347,123 @@
     }
   ],
   "projects": [
+    {
+      "id": "integrated-sports-finance-dynamic-decision-system-for-the-golden-state-warriors",
+      "name": {
+        "en": "Integrated Sports-Finance Dynamic Decision System for the Golden State Warriors",
+        "zh": "金州勇士队商业运营与体育竞技综合动态决策系统"
+      },
+      "role": {
+        "en": "Team Member / Core Modeler & Visualization Lead",
+        "zh": "团队成员 / 核心建模与可视化"
+      },
+      "period": "2026.01 - 2026.02",
+      "location": {
+        "en": "Beijing, China",
+        "zh": "北京, 中国"
+      },
+      "details": {
+        "en": [
+          "Problem D of the 2026 ICM, winning the global Honorable Mention (H Prize).",
+          "Developed a franchise-management decision model for the Golden State Warriors, balancing profitability and on-court competitiveness using threshold-based expansion and deleveraging strategies.",
+          "Formulated player acquisition as a multi-objective 0–1 integer linear programming problem and applied branch-and-bound optimization to select a 15-player roster within a modeled $191M budget.",
+          "Conducted 10,000 Monte Carlo simulations in Python to assess star-player injuries and insurance/tax relief (estimating $78.73M potential savings), modeled dynamic ticket pricing multipliers, and contributed to a 25-page technical report."
+        ],
+        "zh": [
+          "2026年美国大学生数学建模竞赛 (ICM) D题，荣获全球二等奖 (Honorable Mention, H奖)。",
+          "为金州勇士队构建球队商业运营与竞技综合决策模型，通过阈值驱动的扩张与降杠杆策略平衡盈利能力与赛场竞争力。",
+          "将球员引援建模为多目标 0–1 整数线性规划问题，应用分支定界法在 1.91 亿美元模拟预算内优化选出 15 人阵容。",
+          "在 Python 中开展 10,000 次蒙特卡洛模拟评估核心球员伤病冲击及保险/税收减免（测算潜在节省达 7,873 万美元），构建动态票价乘数模型并完成 25 页全英文技术报告。"
+        ]
+      },
+      "keywords": {
+        "en": [
+          "Python",
+          "Multi-Objective Programming",
+          "Monte Carlo Simulation",
+          "Linear Regression",
+          "LaTeX",
+          "Data Visualization"
+        ],
+        "zh": [
+          "Python",
+          "多目标规划",
+          "蒙特卡洛模拟",
+          "线性回归",
+          "LaTeX排版",
+          "数据可视化"
+        ]
+      },
+      "photos": [
+        "1.jpg",
+        "2.jpg",
+        "3.jpg",
+        "4.jpg",
+        "5.jpg",
+        "6.jpg",
+        "7.jpg"
+      ],
+      "certificates": [
+        "MCM26.png"
+      ],
+      "hasMarkdown": true
+    },
+    {
+      "id": "smart-sorting-trash-can-based-on-yolo",
+      "name": {
+        "en": "Smart Sorting Trash Can Based on YOLO",
+        "zh": "基于 YOLO 的智能分类垃圾桶"
+      },
+      "role": {
+        "en": "Project Leader",
+        "zh": "项目组长"
+      },
+      "period": "2024.10 - 2025.08",
+      "location": {
+        "en": "Beijing, China",
+        "zh": "北京, 中国"
+      },
+      "details": {
+        "en": [
+          "Edge Vision Pipeline: Deployed a YOLOv8n visual recognition pipeline on a Raspberry Pi, applied data augmentation, and expanded classification from 4 broad categories to 12 specific classes.",
+          "Accuracy & Evaluation: Evaluated via normalized confusion matrix, achieving 100% accuracy for geometrically distinct objects and over 83% accuracy for challenging items such as reflective cans and batteries.",
+          "System Integration & Awards: Implemented simultaneous multi-item detection and independently developed the sorting mechanism; won Grand Prize in Beijing Division and National Second Prize in China Undergraduate Engineering Practice and Innovation Competition (2025)."
+        ],
+        "zh": [
+          "端侧视觉流水线：在树莓派部署 YOLOv8n 视觉识别模型，结合数据增强将分类体系从 4 大类细化扩展至 12 个具体类别。",
+          "精度评测表现：通过归一化混淆矩阵评估分类性能，几何特征明显的物品准确率达 100%，反光易拉罐、电池等高难度目标准确率超过 83%。",
+          "机电协同与获奖：实现多垃圾目标同步检测并独立开发分拣机构；荣获 2025 年中国大学生工程实践与创新能力大赛北京市特等奖及全国二等奖。"
+        ]
+      },
+      "keywords": {
+        "en": [
+          "YOLOv8",
+          "Arduino",
+          "Electromechanical",
+          "Vision Recognition"
+        ],
+        "zh": [
+          "YOLOv8",
+          "Arduino",
+          "机电控制",
+          "视觉识别"
+        ]
+      },
+      "photos": [
+        "0ac215e86965f3489dadaceb0317981e.jpg",
+        "c77bbf3d07b780dbcb08d7b5a2e2c5b6.jpg",
+        "ce0496319deee610b66168b8ac0280f3.jpg",
+        "cfca6c26bf4a5e4f6a954266641847a3.jpg",
+        "ecf3cc507f64f02c6378d77eb80e0a1c.jpg",
+        "Snipaste_2026-05-18_18-30-21.png",
+        "Snipaste_2026-05-18_18-30-44.png"
+      ],
+      "certificates": [
+        "6e7c4d4be071081d76ebc2e81abc3e5b.jpg",
+        "a712a43036b6e81f9cb0ca565646f7c3.jpg"
+      ],
+      "hasMarkdown": true
+    },
     {
       "id": "hyperlipidemia-risk-warning-and-intervention-system-based-on-lasso-shap-and-dynamic-programming",
       "name": {
@@ -328,60 +511,18 @@
           "多目标优化"
         ]
       },
-      "photos": [],
-      "certificates": [],
-      "hasMarkdown": true
-    },
-    {
-      "id": "integrated-sports-finance-dynamic-decision-system-for-the-golden-state-warriors",
-      "name": {
-        "en": "Integrated Sports-Finance Dynamic Decision System for the Golden State Warriors",
-        "zh": "金州勇士队商业运营与体育竞技综合动态决策系统"
-      },
-      "role": {
-        "en": "Team Member / Core Modeler & Visualization Lead",
-        "zh": "团队成员 / 核心建模与可视化"
-      },
-      "period": "2026.02 - 2026.02",
-      "location": {
-        "en": "Beijing, China",
-        "zh": "北京, 中国"
-      },
-      "details": {
-        "en": [
-          "Problem D of the 2026 ICM, winning the global Honorable Mention (H Prize).",
-          "Built a multi-dimensional leverage decision model across financial, competitive, market, and structural pressure dimensions.",
-          "Applied Multi-Objective Programming (MOP) for player acquisition strategy and Monte Carlo simulation to quantify the stochastic impact of core player injury.",
-          "Designed micro-dynamic ticket pricing multipliers with linear regression and independently generated 25 pages of full English LaTeX typesetting and dynamic charts."
-        ],
-        "zh": [
-          "2026年美国大学生数学建模竞赛 (ICM) D题，荣获全球二等奖 (Honorable Mention, H奖)。",
-          "构建了融合财务、竞技、市场与结构压力的多维度杠杆率决策模型，映射离散管理指令。",
-          "运用多目标规划 (MOP) 计算高性价比引援，并引入蒙特卡洛模拟核心球员伤病对胜率和票价的随机冲击。",
-          "设计了微观动态票价乘数，并独立完成了 25 页全英文 LaTeX 论文排版及成本-收益矩阵、敏感性分析热力图等专业图表。"
-        ]
-      },
-      "keywords": {
-        "en": [
-          "Python",
-          "Multi-Objective Programming",
-          "Monte Carlo Simulation",
-          "Linear Regression",
-          "LaTeX",
-          "Data Visualization"
-        ],
-        "zh": [
-          "Python",
-          "多目标规划",
-          "蒙特卡洛模拟",
-          "线性回归",
-          "LaTeX排版",
-          "数据可视化"
-        ]
-      },
-      "photos": [],
+      "photos": [
+        "1.jpg",
+        "2.jpg",
+        "3.jpg",
+        "4.jpg",
+        "5.jpg",
+        "6.jpg",
+        "7.jpg",
+        "8.jpg"
+      ],
       "certificates": [
-        "MCM26.png"
+        "26MMC.png"
       ],
       "hasMarkdown": true
     },
@@ -395,21 +536,23 @@
         "en": "Project Leader",
         "zh": "项目组长"
       },
-      "period": "2025.03 - 2026.03",
+      "period": "2025.01 - 2026.03",
       "location": {
         "en": "Beijing, China",
         "zh": "北京, 中国"
       },
       "details": {
         "en": [
-          "Team Coordination: Established agile dev cycle, coordinated hardware chassis design and upper-level software algorithms.",
-          "Multi-Modal Integration: Based on ROS and SLAM tech, achieved indoor mapping and navigation. Deployed YOLO for object detection and Ollama local LLM for offline voice control.",
-          "Achievements: Won First Prize in 2025 'Challenge Cup' Beijing Extracurricular Academic Competition, evaluated as a Municipal Level Project."
+          "Team Leader: Coordinated hardware and software integration, implemented chassis motion control, configured LiDAR sensors, and integrated ROS-based SLAM with path planning for autonomous navigation.",
+          "Vision Upgrade: Replaced HSV-based traffic-light recognition with YOLOv8 object detection to improve localization under varying lighting conditions and for small targets.",
+          "Quantitative Evaluation: Evaluated on 400+ urban scenes from the S2TLD dataset, increasing recall from 17.5% to 67.5% and F1 score from 27% to 70% on the same evaluation set.",
+          "Achievements: Won Third Prize in the 2025 Beijing \"Challenge Cup\" Capital College Students' Extracurricular Academic Science and Technology Works Competition, evaluated as a Municipal Level Project."
         ],
         "zh": [
-          "团队统筹与敏捷管理：定期组织研发会议，建立敏捷开发周期与问题追踪机制；统筹协调底层硬件结构设计与上层软件算法接口对接。",
-          "多模态系统集成与算法落地：基于 ROS 系统与 SLAM 技术实现室内高精度环境建图与自主导航；部署 YOLO 目标检测模型，完成 Ollama 本地大语言模型部署，实现语音控制。",
-          "科研成果与荣誉认可：成功交付具备感知、决策、反馈闭环的产品原型，带队斩获 2025 年 “挑战杯” 首都大学生课外学术科技作品竞赛三等奖，并评定为北京市级大创项目。"
+          "团队统筹与系统集成：担任项目组长，统筹软硬件集成、底盘运动控制、激光雷达配置与测试，并集成基于 ROS 的 SLAM 建图定位与自主导航路径规划。",
+          "视觉识别升级：使用 YOLOv8 目标检测替代传统 HSV 交通信号灯识别方法，显著提升复杂光照及小目标场景下的定位鲁棒性。",
+          "量化评测突破：在 S2TLD 数据集 400+ 城市场景上进行系统评测，同一评测集下召回率从 17.5% 提升至 67.5%，F1 分数从 27% 提升至 70%。",
+          "科研成果与荣誉认可：成功交付闭环原型系统，带队斩获 2025 年“挑战杯”首都大学生课外学术科技作品竞赛北京市三等奖，并获评北京市级大创项目。"
         ]
       },
       "keywords": {
@@ -460,14 +603,14 @@
       },
       "details": {
         "en": [
-          "Experimental Design: Evaluated ChatGPT-5 and Gemini 2.5 on Theory of Mind (ToM) and cognitive biases based on the Kosinski task.",
-          "Quantitative Analysis: Used Python (Pandas, NumPy, SciPy) to parse massive JSON experimental data, introducing Pearson correlation and Bland-Altman statistics.",
-          "Achievements: English paper officially accepted by EIEPD 2026 (EI Compendex & Scopus indexed)."
+          "Experimental Design: Evaluated large language models across multiple psychological dimensions; replicated Kosinski's false-belief task framework to assess theory-of-mind reasoning (advised by Prof. Philipp Koehn & Prof. Bo Wang).",
+          "Quantitative Analysis: Independently processed JSON experimental outputs using Python (pandas, NumPy, SciPy); conducted Pearson correlation, intraclass correlation coefficient (ICC), and Bland–Altman analyses to assess rating reliability and agreement.",
+          "Publication: Zhang, W. (2026). Multidimensional psychological abilities in new-generation large language models. Proceedings of SPIE, 14241, 142413N. https://doi.org/10.1117/12.3114823"
         ],
         "zh": [
-          "实验设计：聚焦大模型与心理学交叉领域，基于经典心理学范式复现 Kosinski 错误信念任务框架，系统性评估 ChatGPT-5、Gemini 2.5 等新一代大模型在心理理论等多维度的类人认知表现。",
-          "量化分析：独立解析大规模 JSON 实验输出数据，利用 Python (Pandas、NumPy、SciPy) 进行核心数据处理与可视化绘制；引入 Pearson 相关系数、Bland-Altman 等严谨的统计学方法。",
-          "科研成果：以第一作者身份撰写并发表英文学术论文，该论文已被第五届电子信息工程与数据处理国际会议 (EIEPD 2026) 正式录用，支持 EI Compendex 与 Scopus 双检索。"
+          "实验设计：围绕大模型多维心理学能力开展评估（指导教师：Philipp Koehn 教授 & 王博教授），复现 Kosinski 错误信念任务框架以评估心理理论（Theory of Mind）推理能力。",
+          "量化分析：独立使用 Python (pandas, NumPy, SciPy) 解析大规模 JSON 实验输出；开展 Pearson 相关分析、组内相关系数 (ICC) 分析及 Bland–Altman 一致性分析评估信度与一致性。",
+          "学术发表：第一作者论文已正式发表于 Proceedings of SPIE, 14241, 142413N (https://doi.org/10.1117/12.3114823)，支持 EI Compendex 与 Scopus 检索。"
         ]
       },
       "keywords": {
@@ -489,68 +632,18 @@
         ]
       },
       "photos": [
-        "mock-preview-01.svg",
-        "mock-preview-02.svg",
-        "mock-preview-03.svg"
+        "F1.png",
+        "F2.png",
+        "F3.png",
+        "F4.png",
+        "F5.png",
+        "F6.png",
+        "F7.png",
+        "F8.png",
+        "F9.png"
       ],
       "certificates": [
         "66c1b3de9691c2125f2225a66c5eb1df.jpg"
-      ],
-      "hasMarkdown": true
-    },
-    {
-      "id": "smart-sorting-trash-can-based-on-yolo",
-      "name": {
-        "en": "Smart Sorting Trash Can Based on YOLO",
-        "zh": "基于 YOLO 的智能分类垃圾桶"
-      },
-      "role": {
-        "en": "Project Leader",
-        "zh": "项目组长"
-      },
-      "period": "2024.11 - 2025.01",
-      "location": {
-        "en": "Beijing, China",
-        "zh": "北京, 中国"
-      },
-      "details": {
-        "en": [
-          "Program Dev: Led the programming of electromechanical control and auto-sorting based on YOLOv8 vision recognition.",
-          "Hardware Collaboration: Worked closely with mechanical team to ensure perfect combination of appearance and function.",
-          "Achievements: Won Special Prize in Beijing Undergraduate Engineering Practice and Innovation Competition, and National Second Prize."
-        ],
-        "zh": [
-          "程序开发：主导编写机械电控与分拣程序，实现舵机精准控制与垃圾桶自动分类，并完善满载检测功能与视觉识别系统，确保 YOLOv8 模型识别准确率和稳定性。",
-          "硬件协作：与机械团队密切合作，共同设计垃圾桶外观，确保外观与功能的完美结合，并建立独立分拣机构。",
-          "项目成果：项目荣获北京市大学生工程实践与创新能力大赛特等奖，并被推荐进入中国大学生工程实践与创新能力大赛并获得全国二等奖。"
-        ]
-      },
-      "keywords": {
-        "en": [
-          "YOLOv8",
-          "Arduino",
-          "Electromechanical",
-          "Vision Recognition"
-        ],
-        "zh": [
-          "YOLOv8",
-          "Arduino",
-          "机电控制",
-          "视觉识别"
-        ]
-      },
-      "photos": [
-        "0ac215e86965f3489dadaceb0317981e.jpg",
-        "c77bbf3d07b780dbcb08d7b5a2e2c5b6.jpg",
-        "ce0496319deee610b66168b8ac0280f3.jpg",
-        "cfca6c26bf4a5e4f6a954266641847a3.jpg",
-        "ecf3cc507f64f02c6378d77eb80e0a1c.jpg",
-        "Snipaste_2026-05-18_18-30-21.png",
-        "Snipaste_2026-05-18_18-30-44.png"
-      ],
-      "certificates": [
-        "6e7c4d4be071081d76ebc2e81abc3e5b.jpg",
-        "a712a43036b6e81f9cb0ca565646f7c3.jpg"
       ],
       "hasMarkdown": true
     },
@@ -598,54 +691,17 @@
         ]
       },
       "photos": [
-        "mock-preview-01.svg",
-        "mock-preview-02.svg",
-        "mock-preview-03.svg"
+        "05347d8f0f2c1ee99d3a1a4d63b0a4c7.jpg",
+        "1c483c45a1796b064bf115387734f600.jpg",
+        "1c7f69d465bc1f60450a45ef20cf38eb.jpg",
+        "1dad8ca60e2583f60412847a6a21729d.jpg",
+        "88b99b6f0e3718a5914b01e3d3cbde7d.jpg",
+        "91d0f7e2dde81b3e8aec99cc694e7c29.jpg",
+        "f40ab4bd4096f88f21cd623ca5171092.jpg"
       ],
-      "certificates": [],
-      "hasMarkdown": true
-    },
-    {
-      "name": {
-        "en": "Equatorial Mount Model Design",
-        "zh": "赤道仪"
-      },
-      "role": {
-        "en": "External Assistant",
-        "zh": "外援"
-      },
-      "period": "2024.05 - 2025.06",
-      "location": {
-        "en": "North China University of Technology",
-        "zh": "北方工业大学"
-      },
-      "details": {
-        "en": [
-          "Drew part drawings and engineering drawings for the equatorial mount model."
-        ],
-        "zh": [
-          "绘制赤道仪模型的零件图，工程图"
-        ]
-      },
-      "id": "equatorial-mount-model-design",
-      "keywords": {
-        "en": [
-          "3D Modeling",
-          "Engineering Drawing",
-          "Parts Design"
-        ],
-        "zh": [
-          "3D建模",
-          "工程制图",
-          "零件设计"
-        ]
-      },
-      "photos": [
-        "mock-preview-01.svg",
-        "mock-preview-02.svg",
-        "mock-preview-03.svg"
+      "certificates": [
+        "bad3d1d16473f9f1e3fe096491aa1525.jpg"
       ],
-      "certificates": [],
       "hasMarkdown": true
     },
     {
@@ -688,13 +744,73 @@
         ]
       },
       "photos": [
-        "mock-preview-01.svg",
-        "mock-preview-02.svg",
-        "mock-preview-03.svg"
+        "图片1.jpg",
+        "图片10.png",
+        "图片11.png",
+        "图片12.png",
+        "图片13.png",
+        "图片14.png",
+        "图片15.png",
+        "图片2.png",
+        "图片3.png",
+        "图片4.jpg",
+        "图片5.png",
+        "图片6.png",
+        "图片7.png",
+        "图片8.png",
+        "图片9.png"
       ],
       "certificates": [
         "市场调查.PNG"
       ],
+      "hasMarkdown": true
+    },
+    {
+      "name": {
+        "en": "Equatorial Mount Model Design",
+        "zh": "赤道仪"
+      },
+      "role": {
+        "en": "External Assistant",
+        "zh": "外援"
+      },
+      "period": "2024.05 - 2025.06",
+      "location": {
+        "en": "North China University of Technology",
+        "zh": "北方工业大学"
+      },
+      "details": {
+        "en": [
+          "Drew part drawings and engineering drawings for the equatorial mount model."
+        ],
+        "zh": [
+          "绘制赤道仪模型的零件图，工程图"
+        ]
+      },
+      "id": "equatorial-mount-model-design",
+      "keywords": {
+        "en": [
+          "3D Modeling",
+          "Engineering Drawing",
+          "Parts Design"
+        ],
+        "zh": [
+          "3D建模",
+          "工程制图",
+          "零件设计"
+        ]
+      },
+      "photos": [
+        "01028a7b492d5eafb6194668b727cf9d.jpg",
+        "46477a936931497908759af0e42b9997.jpg",
+        "58477261dfc1ad803a4f7f63ea29489d.jpg",
+        "699f7fb1edff7ffb8f2b116d8da8d95e.jpg",
+        "a5d0aa450bc756244e3457e27628efc9.jpg",
+        "ae6d2deec3231acde5ee2a195bbc8b74.jpg",
+        "eed94cc0fb48e96465e80caaf42db759.jpg",
+        "f56852afa0149ea3297147890303a8e5.jpg"
+      ],
+      "certificates": [],
       "hasMarkdown": true
     },
     {
@@ -760,6 +876,96 @@
     },
     {
       "name": {
+        "en": "Arduino-based Smart Car",
+        "zh": "基于Arduino的智能小车"
+      },
+      "role": {
+        "en": "Team Leader",
+        "zh": "组长"
+      },
+      "period": "2023.09 - 2023.12",
+      "location": {
+        "en": "North China University of Technology",
+        "zh": "北方工业大学"
+      },
+      "details": {
+        "en": [
+          "Built a smart car based on Arduino.",
+          "Implemented line-tracking, obstacle avoidance, and remote control functions."
+        ],
+        "zh": [
+          "基于Arduino构建智能小车",
+          "实现循迹和避障功能",
+          "以及遥控功能"
+        ]
+      },
+      "id": "arduino-based-smart-car",
+      "keywords": {
+        "en": [
+          "Arduino",
+          "Line-tracking",
+          "Obstacle Avoidance",
+          "Remote Control"
+        ],
+        "zh": [
+          "Arduino",
+          "循迹",
+          "避障",
+          "遥控"
+        ]
+      },
+      "photos": [],
+      "certificates": [
+        "Arduino.png"
+      ],
+      "hasMarkdown": true
+    },
+    {
+      "name": {
+        "en": "Intelligent Badminton Robot",
+        "zh": "智能羽毛球机器人"
+      },
+      "role": {
+        "en": "Team Leader",
+        "zh": "组长"
+      },
+      "period": "2024.04 - 2024.04",
+      "location": {
+        "en": "North China University of Technology",
+        "zh": "北方工业大学"
+      },
+      "details": {
+        "en": [
+          "Drew 3D models of the badminton robot, conceptualized the mechanisms of various parts, and outlined the selection of hardware and algorithms.",
+          "Participated independently during freshman year, but due to limited knowledge and the massive scope of the project, it remained at the software conceptualization stage without a physical output."
+        ],
+        "zh": [
+          "绘制羽毛球机器人的3D模型，构思羽毛球各部位机构，以及硬件的选择和算法的选择思路",
+          "大一下独立参赛，但由于知识量过少，以及项目体系过大难以实现",
+          "只停留在软件构思层面，没有实物产出"
+        ]
+      },
+      "id": "intelligent-badminton-robot",
+      "keywords": {
+        "en": [
+          "3D Modeling",
+          "Hardware Selection",
+          "Mechanism Design"
+        ],
+        "zh": [
+          "3D建模",
+          "硬件选型",
+          "机构设计"
+        ]
+      },
+      "photos": [],
+      "certificates": [
+        "XMZ.png"
+      ],
+      "hasMarkdown": true
+    },
+    {
+      "name": {
         "en": "HarmonyOS-based Personal Blog Software",
         "zh": "基于鸿蒙的个人博客软件开发"
       },
@@ -805,11 +1011,7 @@
           "后端开发"
         ]
       },
-      "photos": [
-        "mock-preview-01.svg",
-        "mock-preview-02.svg",
-        "mock-preview-03.svg"
-      ],
+      "photos": [],
       "certificates": [],
       "hasMarkdown": true
     },
@@ -860,110 +1062,8 @@
           "后端开发"
         ]
       },
-      "photos": [
-        "mock-preview-01.svg",
-        "mock-preview-02.svg",
-        "mock-preview-03.svg"
-      ],
+      "photos": [],
       "certificates": [],
-      "hasMarkdown": true
-    },
-    {
-      "name": {
-        "en": "Intelligent Badminton Robot",
-        "zh": "智能羽毛球机器人"
-      },
-      "role": {
-        "en": "Team Leader",
-        "zh": "组长"
-      },
-      "period": "2024.04 - 2024.04",
-      "location": {
-        "en": "North China University of Technology",
-        "zh": "北方工业大学"
-      },
-      "details": {
-        "en": [
-          "Drew 3D models of the badminton robot, conceptualized the mechanisms of various parts, and outlined the selection of hardware and algorithms.",
-          "Participated independently during freshman year, but due to limited knowledge and the massive scope of the project, it remained at the software conceptualization stage without a physical output."
-        ],
-        "zh": [
-          "绘制羽毛球机器人的3D模型，构思羽毛球各部位机构，以及硬件的选择和算法的选择思路",
-          "大一下独立参赛，但由于知识量过少，以及项目体系过大难以实现",
-          "只停留在软件构思层面，没有实物产出"
-        ]
-      },
-      "id": "intelligent-badminton-robot",
-      "keywords": {
-        "en": [
-          "3D Modeling",
-          "Hardware Selection",
-          "Mechanism Design"
-        ],
-        "zh": [
-          "3D建模",
-          "硬件选型",
-          "机构设计"
-        ]
-      },
-      "photos": [
-        "mock-preview-01.svg",
-        "mock-preview-02.svg",
-        "mock-preview-03.svg"
-      ],
-      "certificates": [
-        "XMZ.png"
-      ],
-      "hasMarkdown": true
-    },
-    {
-      "name": {
-        "en": "Arduino-based Smart Car",
-        "zh": "基于Arduino的智能小车"
-      },
-      "role": {
-        "en": "Team Leader",
-        "zh": "组长"
-      },
-      "period": "2023.09 - 2023.12",
-      "location": {
-        "en": "North China University of Technology",
-        "zh": "北方工业大学"
-      },
-      "details": {
-        "en": [
-          "Built a smart car based on Arduino.",
-          "Implemented line-tracking, obstacle avoidance, and remote control functions."
-        ],
-        "zh": [
-          "基于Arduino构建智能小车",
-          "实现循迹和避障功能",
-          "以及遥控功能"
-        ]
-      },
-      "id": "arduino-based-smart-car",
-      "keywords": {
-        "en": [
-          "Arduino",
-          "Line-tracking",
-          "Obstacle Avoidance",
-          "Remote Control"
-        ],
-        "zh": [
-          "Arduino",
-          "循迹",
-          "避障",
-          "遥控"
-        ]
-      },
-      "photos": [
-        "mock-preview-01.svg",
-        "mock-preview-02.svg",
-        "mock-preview-03.svg"
-      ],
-      "certificates": [
-        "Arduino.png"
-      ],
       "hasMarkdown": true
     }
   ],
@@ -976,52 +1076,26 @@
       },
       "items": {
         "en": [
-          "Chinese (Native)",
-          "English (Fluent, TOEFL iBT 5)"
+          "Mandarin Chinese (Native)",
+          "English (Fluent, TOEFL iBT: 5.0/6.0)"
         ],
         "zh": [
           "中文 (母语)",
-          "英文 (流利, 托福 iBT 5)"
-        ]
-      }
-    },
-    {
-      "id": "skill-1-38srsl9",
-      "category": {
-        "en": "Office & Media",
-        "zh": "办公与媒体工具"
-      },
-      "items": {
-        "en": [
-          "Word",
-          "Excel",
-          "PowerPoint",
-          "Photoshop",
-          "Premiere Pro",
-          "After Effects",
-          "Final Cut Pro"
-        ],
-        "zh": [
-          "Word",
-          "Excel",
-          "PowerPoint",
-          "Photoshop",
-          "Premiere Pro",
-          "After Effects",
-          "Final Cut Pro"
+          "英文 (流利, 托福 iBT: 5.0/6.0)"
         ]
       }
     },
     {
       "id": "skill-2-v1u4zia",
       "category": {
-        "en": "Programming",
+        "en": "Programming Languages",
         "zh": "编程语言"
       },
       "items": {
         "en": [
           "Python",
           "SQL",
+          "MATLAB",
           "Java",
           "C",
           "C++",
@@ -1030,6 +1104,7 @@
         "zh": [
           "Python",
           "SQL",
+          "MATLAB",
           "Java",
           "C",
           "C++",
@@ -1038,31 +1113,68 @@
       }
     },
     {
-      "id": "skill-3-b8prv82",
+      "id": "skill-1-38srsl9",
       "category": {
-        "en": "AI & Software Dev",
-        "zh": "人工智能与软件开发"
+        "en": "Data Science & ML",
+        "zh": "数据科学与机器学习"
       },
       "items": {
         "en": [
-          "Deep Learning",
-          "Computer Vision (YOLO)",
-          "Transformer",
-          "RAG",
-          "Prompt Engineering",
-          "API Integration",
-          "Spring Boot",
-          "FastAPI"
+          "pandas",
+          "NumPy",
+          "SciPy",
+          "scikit-learn",
+          "XGBoost",
+          "Matplotlib",
+          "Seaborn",
+          "Integer Linear Programming",
+          "Monte Carlo Simulation"
         ],
         "zh": [
-          "深度学习",
-          "计算机视觉 (YOLO)",
-          "Transformer 架构",
-          "检索增强生成 (RAG)",
-          "提示词工程",
-          "API 集成",
+          "pandas",
+          "NumPy",
+          "SciPy",
+          "scikit-learn",
+          "XGBoost",
+          "Matplotlib",
+          "Seaborn",
+          "整数线性规划",
+          "蒙特卡洛模拟"
+        ]
+      }
+    },
+    {
+      "id": "skill-3-b8prv82",
+      "category": {
+        "en": "AI, Software & Hardware",
+        "zh": "AI、软件与硬件开发"
+      },
+      "items": {
+        "en": [
+          "RAG",
+          "FAISS",
+          "FastAPI",
           "Spring Boot",
-          "FastAPI"
+          "SSE",
+          "YOLOv8",
+          "ROS",
+          "SLAM",
+          "Image Processing",
+          "Raspberry Pi",
+          "Arduino"
+        ],
+        "zh": [
+          "RAG",
+          "FAISS",
+          "FastAPI",
+          "Spring Boot",
+          "SSE",
+          "YOLOv8",
+          "ROS",
+          "SLAM",
+          "图像处理",
+          "树莓派 (Raspberry Pi)",
+          "Arduino"
         ]
       }
     }
@@ -1098,11 +1210,17 @@
         ]
       },
       "photos": [
-        "mock-preview-01.svg",
-        "mock-preview-02.svg",
-        "mock-preview-03.svg"
+        "05347d8f0f2c1ee99d3a1a4d63b0a4c7.jpg",
+        "1c483c45a1796b064bf115387734f600.jpg",
+        "1c7f69d465bc1f60450a45ef20cf38eb.jpg",
+        "1dad8ca60e2583f60412847a6a21729d.jpg",
+        "88b99b6f0e3718a5914b01e3d3cbde7d.jpg",
+        "91d0f7e2dde81b3e8aec99cc694e7c29.jpg",
+        "f40ab4bd4096f88f21cd623ca5171092.jpg"
       ],
-      "certificates": [],
+      "certificates": [
+        "bad3d1d16473f9f1e3fe096491aa1525.jpg"
+      ],
       "hasMarkdown": true
     },
     {
@@ -1168,9 +1286,11 @@
       },
       "id": "community-garbage-classification-volunteer",
       "photos": [
-        "mock-preview-01.svg",
-        "mock-preview-02.svg",
-        "mock-preview-03.svg"
+        "1bc91fed26982ed4bdcd113f5319f918.jpg",
+        "532632dfc6fdb39a71d30375654fa9c5.jpg",
+        "5dcc50da9851d799a678e6e13ef403f4 - 副本.jpg",
+        "5dcc50da9851d799a678e6e13ef403f4.jpg",
+        "c13975612a75c32f9f7e76f9f462a3c9.jpg"
       ],
       "certificates": [],
       "hasMarkdown": true
@@ -1199,9 +1319,7 @@
       },
       "id": "earth-day-volunteer-activity",
       "photos": [
-        "mock-preview-01.svg",
-        "mock-preview-02.svg",
-        "mock-preview-03.svg"
+        "2ada3960f52cbf644e5372e8f0eb5762.jpg"
       ],
       "certificates": [],
       "hasMarkdown": true
@@ -1230,9 +1348,10 @@
       },
       "id": "beijing-marathon-volunteer",
       "photos": [
-        "mock-preview-01.svg",
-        "mock-preview-02.svg",
-        "mock-preview-03.svg"
+        "624e96afc46df2cb3997e980d1e3b2ef.jpg",
+        "73f9e9da7e8f6bcd987e9012d9e1db13.jpg",
+        "f67a192d678d144e1bdd34bff03402e3.jpg",
+        "feea54547f828c3e2b417506778fec4d.jpg"
       ],
       "certificates": [
         "cert.png"

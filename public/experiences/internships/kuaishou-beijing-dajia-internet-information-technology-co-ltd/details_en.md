@@ -1,6 +1,6 @@
 # Kuaishou (Beijing Dajia Internet Information Technology Co., Ltd.)
 
-**Recommendation Algorithm Intern - [E-commerce] (AI Search Strategy)** | August 2026 - November 2026
+**Recommendation Algorithm Intern – E-commerce (AI Search Strategy)** | September 2026 - Present
 
 **TL;DR:** Focused on evaluation and algorithmic optimization for Kuaishou's E-commerce AI Search. Established an end-to-end badcase attribution system identifying intent recognition and planning bottlenecks; constructed 210K model-spec samples and executed two-stage model training (430M pre-train + 3M fine-tune) with hierarchical intent outputs; redesigned the Planning Agent taxonomy to 7 classes, fine-tuned Qwen3-0.6B with 205K SFT samples, and automated GPT-4o active learning badcase loops, achieving +1.619% in e-commerce intent queries and +2.616% in product intent queries.
 
